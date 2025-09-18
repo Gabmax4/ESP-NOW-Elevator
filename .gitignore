@@ -1,0 +1,22 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Arduino/PlatformIO
+.pio/
+build/
+cmake-build-*/
+
+# Binaries/artifacts
+*.bin
+*.elf
+*.map
+*.hex
+
+# Local config
+mac_config.h
